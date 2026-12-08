@@ -35,4 +35,4 @@ A professional technical repository dedicated to mastering **Object-Oriented Pro
 **Pranali** *MCA Student | Java Developer | Tech Portfolio Builder*
 
 ---
-*This repository is part of a structured learning path to master Java Backend Development.*
+* **Goal:** Building a strong technical foundation for professional software roles. *
