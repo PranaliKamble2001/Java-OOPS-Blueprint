@@ -27,12 +27,12 @@ A professional technical repository dedicated to mastering **Object-Oriented Pro
 * **Language:** Java 17+ (Core Java)
 * **IDE:** Eclipse Enterprise Edition / VS Code
 * **Architecture:** Modular Project Structure (Source-based)
-* **Goal:** Building a robust technical foundation for Professional Software Roles (April 2026).
+* **Goal:** Building a strong technical foundation for professional software roles.
 
 ---
 
 ##  Author
-**Pranali** *MCA Student | Java Developer | Tech Portfolio Builder*
+**Pranali** | MCA Student | Java Developer | Tech Portfolio Builder
 
 ---
-* **Goal:** Building a strong technical foundation for professional software roles. *
+*This repository is part of a structured learning path to master Java Backend Development.*
